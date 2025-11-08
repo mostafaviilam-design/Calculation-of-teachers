@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang='fa' dir='rtl'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>تبدیل اکسل به HTML — بدون تغییر</title>
+<style>table{border-collapse:collapse;width:100%;}td,th{border:1px solid #ccc;padding:6px;vertical-align:top;}input[type=number]{width:100%;box-sizing:border-box;padding:6px;font-size:inherit;font-family:inherit;}</style>
+</head><body>
+<div style='padding:12px;'>
+<table>
+<tr>
+<th style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">محاسبه ساعت و تعداد معلمان مورد نیاز در پایه هفتم</th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'B Titr'; font-size: 14.7px; background-color: #000000; text-align: center; vertical-align: center; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+<th style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></th>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; font-weight: bold; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">درس</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px; font-weight: bold; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">ساعت هفتگی هر کلاس</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px; font-weight: bold; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">تعداد کلاس‌ها</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px; font-weight: bold; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">ساعت کل</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px; font-weight: bold; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">تعداد معلم (اعشاری)</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px; font-weight: bold; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">تعداد معلم (گرد شده به بالا)</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">تربیت بدنی</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">2</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">تفکر و سبک زندگی</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">2</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">کار و فناوری</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">2</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">فرهنگ و هنر</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">2</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">مطالعات اجتماعی</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">3</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">ریاضیات</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">4</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">علوم تجربی</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">3</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">زبان خارجی</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">2</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">عربی</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">2</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">ادبیات فارسی</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">4</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFCCECFF; text-align: center; vertical-align: center; white-space: nowrap;">دینی و قرآن</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">4</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #FFFFFF00; text-align: center; vertical-align: center; white-space: nowrap;">جمع کل</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'B Titr'; font-size: 14.7px;  text-align: center; vertical-align: center; white-space: nowrap;">0</td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #000000; text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+<tr>
+<td style="font-family: 'B Titr'; font-size: 14.7px; background-color: #000000; text-align: center; vertical-align: center; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+<td style="font-family: 'Calibri'; font-size: 14.7px; background-color: #000000; white-space: nowrap;"></td>
+</tr>
+</table>
+<p style='margin-top:12px;font-size:0.9em;color:#666;'>توضیح: ستون «تعداد کلاس ها» به‌صورت ورودی عددی قابل ویرایش قرار گرفته است؛ بقیه خانه‌ها متن فقط-خواندنی هستند و طراحی/فونت سلول‌ها تا حد ممکن حفظ شده‌اند.</p>
+</div></body></html>
